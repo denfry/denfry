@@ -1,28 +1,69 @@
 # Denfry
 
-[![Telegram](https://img.shields.io/badge/Telegram-@kfcbossalbino-0a0a0a?style=flat-square&logo=telegram)](https://t.me/kfcbossalbino)
-[![GitHub](https://img.shields.io/badge/GitHub-denfry-0a0a0a?style=flat-square&logo=github)](https://github.com/denfry)
+**Backend / Fullstack Developer** focused on TypeScript, Node.js, NestJS, Next.js, PostgreSQL and production systems.
 
-Java developer. I build server-side Minecraft systems — plugins, mods, and
-anti-cheat — and open-source tooling for AI coding agents. I run my own
-Minecraft server, so most projects are tested in real production.
+I build complete products end-to-end: backend APIs, databases, authentication, admin panels, realtime features, integrations, tests, Docker infrastructure and CI/CD. I also work with Python and Java and actively use AI-assisted development as an engineering productivity tool.
 
-**Portfolio:** [denfry.github.io](https://denfry.github.io)
+**Open to Backend / Fullstack Junior+ / Middle- roles and strong engineering internships.**
 
-### Selected work
+[Portfolio](https://denfry.github.io) · [All repositories](https://github.com/denfry?tab=repositories)
 
-- **[codebase-index](https://github.com/denfry/codebase-index)** — local-first codebase indexing for AI coding agents (FTS5 + Tree-sitter + graph search, offline). `Python`
-- **[agent-sync](https://github.com/denfry/agent-sync)** — coordinate multiple AI coding-agent sessions: shared tasks, file locks, live messaging over SQLite. `Python`
-- **[OverWatch-ML](https://github.com/denfry/OverWatch-ML)** — cheat-detection system for Minecraft servers using behavior analysis and ML. `Java`
-- **[AquaGuard](https://github.com/denfry/AquaGuard)** — block logging, inspection and rollback mod for Forge 1.18.2–1.21.1. `Java`
-- **[ContinentRegions](https://github.com/denfry/ContinentRegions)** — Paper plugin: draw continents on BlueMap → WorldGuard regions, with REST API. `Java`
-- **[WorldAccessBlocker](https://github.com/denfry/WorldAccessBlocker)** — configurable access control for End, Nether and elytra. `Java`
-- **[VeritasAd](https://github.com/denfry/VeritasAd)** — neural-network analysis system for advertising integrations. `Python`
+## Selected work
 
-### Stack
+### [lk-fd-demo](https://github.com/denfry/lk-fd-demo)
+Full-stack OOH media management system built from a real-world specification.
 
-Java · Paper / Spigot / Forge · Spring · PostgreSQL · MySQL · Python · SQL · Git
+`Next.js 16` · `React` · `TypeScript` · `PostgreSQL` · `Prisma` · `Auth.js` · `Vitest` · `Playwright`
 
-### Contact
+- Role-based authentication for CLIENT / ADMIN
+- REST APIs, CRUD admin panel and server-side business logic
+- Interactive map, filtering and availability/pricing workflows
+- CSV/XLSX import with idempotent upsert and Excel export
+- Unit and E2E tests, Docker-based local environment
 
-[Telegram @kfcbossalbino](https://t.me/kfcbossalbino) · [GitHub](https://github.com/denfry) · [all repositories](https://github.com/denfry?tab=repositories)
+### [codebase-index](https://github.com/denfry/codebase-index)
+Local-first codebase indexing and retrieval for AI coding agents.
+
+`Python` · `SQLite FTS5` · `Tree-sitter` · graph search
+
+### [agent-sync](https://github.com/denfry/agent-sync)
+Coordination layer for multiple AI coding-agent sessions with shared tasks, file locks and live messaging.
+
+`Python` · `SQLite`
+
+### [OverWatch-ML](https://github.com/denfry/OverWatch-ML)
+Behavior-based cheat detection system with multi-stage anomaly analysis for Minecraft servers.
+
+`Java 21` · behavioral analytics · async processing
+
+### [AquaGuard](https://github.com/denfry/AquaGuard)
+Block logging, inspection and rollback system for Forge servers.
+
+`Java` · persistence · event-driven architecture
+
+## Private / production work
+
+Source can be shown during the hiring process where appropriate.
+
+### VibeForge
+Agentic coding platform with a standalone NestJS backend and Next.js frontend.
+
+`NestJS` · `TypeScript` · `Next.js` · `React` · `Prisma` · `PostgreSQL` · `Redis` · `BullMQ` · `WebSocket` · `Swagger` · `Docker`
+
+Backend modules include authentication, users, projects, tasks, AI agents, billing, integrations, deployments, audit, notifications and realtime communication.
+
+### Politernal web platform
+Production web platform with shop, accounts, admin tooling, bots and server integrations.
+
+`Next.js` · `React` · `TypeScript` · `PostgreSQL` · `Prisma` · `Docker Compose` · `GitHub Actions`
+
+Self-hosted on a VDS with database migrations, CI/CD, health checks and production operations.
+
+## Stack
+
+**Backend:** TypeScript · Node.js · NestJS · REST · WebSocket · Python · Java  
+**Frontend:** React · Next.js · SSR · TypeScript  
+**Data:** PostgreSQL · MySQL · Prisma · Redis · SQL  
+**Infrastructure:** Docker · Docker Compose · Linux · Nginx / Caddy · GitHub Actions · CI/CD  
+**Testing:** Vitest · Playwright · pytest  
+**Other:** Swagger / OpenAPI · JWT / sessions · OAuth · BullMQ · S3 / MinIO · AI/LLM integrations

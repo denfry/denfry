@@ -1,77 +1,113 @@
-# Denfry
+<div align="center">
+  <img src="https://github.com/denfry.png" width="120" alt="Данила Юрков" />
 
-**Backend / Fullstack Developer** focused on TypeScript, Node.js, NestJS, Next.js, PostgreSQL and production systems.
+# Данила Юрков
 
-I build complete products end-to-end: backend APIs, databases, authentication, admin panels, realtime features, integrations, tests, Docker infrastructure and CI/CD. I also work with Python and Java and actively use AI-assisted development as an engineering productivity tool.
+**Backend / AI-разработчик**
 
-**Open to Backend / Fullstack Junior+ / Middle- roles and strong engineering internships.**
+Python · TypeScript · Node.js · NestJS · FastAPI · React · PostgreSQL · AI/LLM · MCP · RAG
 
-[Portfolio](https://denfry.github.io) · [All repositories](https://github.com/denfry?tab=repositories)
+[Портфолио](https://denfry.github.io) · [Все репозитории](https://github.com/denfry?tab=repositories)
+</div>
 
-## Selected work
+## Обо мне
 
-### [lk-fd-demo](https://github.com/denfry/lk-fd-demo)
-Full-stack OOH media management system built from a real-world specification.
+Разрабатываю backend- и AI-системы: API, базы данных, интеграции, AI-агентов, retrieval/context-инфраструктуру, realtime-сервисы и внутренние инструменты автоматизации.
+
+Использую **Claude Code и Codex** как часть инженерного процесса: от декомпозиции требований и проектирования архитектуры до ревью, тестирования и deployment. Отдельный интерес — **agentic systems, context engineering, MCP, RAG и инструменты для работы AI-агентов с большими кодовыми базами**.
+
+Рассматриваю позиции **Backend / Python / AI Developer уровня Junior+ / Middle-**, а также сильные инженерные стажировки.
+
+## Избранные проекты
+
+### [codebase-index](https://github.com/denfry/codebase-index) — личный open-source проект
+
+Локальный retrieval/context layer для **Claude Code, Codex, OpenCode и MCP-клиентов**. Индексирует репозиторий, извлекает символы и зависимости через Tree-sitter и формирует для AI-агента релевантный контекст с точными ссылками `file:line`.
+
+`Python` · `SQLite / FTS5` · `Tree-sitter` · `MCP` · `Hybrid / Vector Retrieval`
+
+- hybrid и opt-in vector retrieval;
+- граф символов, вызовов, импортов и наследования;
+- impact analysis и diff-aware impact analysis;
+- token-budgeted retrieval и skeletonized context;
+- CLI, skills/plugins и MCP server;
+- локальная работа без сети по умолчанию.
+
+**Измеренный benchmark:** на одной реальной Java-кодовой базе ~55k LOC — **Recall@3 70% против 40% у `rg` + window**, при примерно **13× меньшем answer-context**. Метрика относится только к опубликованному benchmark и не заявляется как универсальный результат.
+
+### [agent-sync](https://github.com/denfry/agent-sync) — личный open-source проект
+
+Инструмент координации нескольких AI coding-agent сессий в одном репозитории.
+
+`Python` · `SQLite` · `Claude Code Skills / Hooks`
+
+- общая доска задач и зависимости между ними;
+- file/resource locks с TTL;
+- обмен сообщениями и shared state;
+- activity log и архитектурные решения;
+- Claude Code hooks, которые помогают предотвращать конфликтующие правки;
+- live operator console для контроля параллельной работы агентов.
+
+### [streamforge-go](https://github.com/denfry/streamforge-go) — инженерный проект
+
+Event-driven backend для обработки и аналитики событий с фокусом на конкурентность и надёжность.
+
+`Go` · `Kafka` · `ClickHouse` · `PostgreSQL` · `Redis` · `Docker Compose`
+
+- bounded worker pool и backpressure;
+- retries и DLQ;
+- PostgreSQL / ClickHouse migrations;
+- health checks и Prometheus metrics;
+- integration tests через Testcontainers.
+
+### [lk-fd-demo](https://github.com/denfry/lk-fd-demo) — fullstack проект
+
+Система управления OOH-медиа, реализованная по прикладному техническому заданию.
 
 `Next.js 16` · `React` · `TypeScript` · `PostgreSQL` · `Prisma` · `Auth.js` · `Vitest` · `Playwright`
 
-- Role-based authentication for CLIENT / ADMIN
-- REST APIs, CRUD admin panel and server-side business logic
-- Interactive map, filtering and availability/pricing workflows
-- CSV/XLSX import with idempotent upsert and Excel export
-- Unit and E2E tests, Docker-based local environment
+- роли CLIENT / ADMIN и защищённые маршруты;
+- REST API, CRUD и серверная бизнес-логика;
+- карта, фильтрация, календарные сценарии и расчёты;
+- CSV/XLSX import с idempotent upsert и Excel export;
+- unit и E2E tests.
 
-### [codebase-index](https://github.com/denfry/codebase-index)
-Local-first codebase indexing and retrieval for AI coding agents.
+## Закрытые и production-проекты
 
-`Python` · `SQLite FTS5` · `Tree-sitter` · graph search
+Исходный код части проектов приватный; при необходимости могу рассказать об архитектуре и показать релевантные части на техническом интервью.
 
-### [agent-sync](https://github.com/denfry/agent-sync)
-Coordination layer for multiple AI coding-agent sessions with shared tasks, file locks and live messaging.
+### VibeForge — собственный приватный проект
 
-`Python` · `SQLite`
+Agentic coding platform: от идеи и требований до архитектуры, backlog, AI-agent orchestration и deployment-инфраструктуры.
 
-### [OverWatch-ML](https://github.com/denfry/OverWatch-ML)
-Behavior-based cheat detection system with multi-stage anomaly analysis for Minecraft servers.
+`NestJS` · `TypeScript` · `Next.js` · `React` · `Prisma` · `PostgreSQL` · `Redis` · `BullMQ` · `WebSocket` · `Docker`
 
-`Java 21` · behavioral analytics · async processing
+Моя зона ответственности — архитектура проекта и реализация backend/fullstack частей: AI-agent framework с provider abstraction, API, очереди, realtime, интеграции, deployment и инфраструктурный слой.
 
-### [AquaGuard](https://github.com/denfry/AquaGuard)
-Block logging, inspection and rollback system for Forge servers.
+### Politernal web platform — production-проект
 
-`Java` · persistence · event-driven architecture
-
-### [streamforge-go](https://github.com/denfry/streamforge-go)
-Concurrency-focused event analytics service with bounded Kafka processing and ClickHouse statistics.
-
-`Go` · Kafka · ClickHouse · PostgreSQL · Redis · Docker Compose · GitHub Actions
-
-- Bounded worker pool, backpressure, retry policy, DLQ and contiguous offset commits
-- Versioned PostgreSQL / ClickHouse migrations, health checks, Prometheus metrics and Testcontainers integration coverage
-
-## Private / production work
-
-Source can be shown during the hiring process where appropriate.
-
-### VibeForge
-Agentic coding platform with a standalone NestJS backend and Next.js frontend.
-
-`NestJS` · `TypeScript` · `Next.js` · `React` · `Prisma` · `PostgreSQL` · `Redis` · `BullMQ` · `WebSocket` · `Swagger` · `Docker`
-
-Backend modules include authentication, users, projects, tasks, AI agents, billing, integrations, deployments, audit, notifications and realtime communication.
-
-### Politernal web platform
-Production web platform with shop, accounts, admin tooling, bots and server integrations.
+Веб-платформа с аккаунтами, магазином, административными инструментами, ботами и внешними интеграциями.
 
 `Next.js` · `React` · `TypeScript` · `PostgreSQL` · `Prisma` · `Docker Compose` · `GitHub Actions`
 
-Self-hosted on a VDS with database migrations, CI/CD, health checks and production operations.
+Работа с production-эксплуатацией: миграции БД, CI/CD, health checks, интеграции, исправление сбоев и deployment на Linux/VDS.
 
-## Stack
+## Технологии
 
-**Backend:** TypeScript · Node.js · NestJS · REST · WebSocket · Python · Java  
-**Frontend:** React · Next.js · SSR · TypeScript  
-**Data:** PostgreSQL · MySQL · Prisma · Redis · SQL  
+**Backend:** Python · TypeScript · Node.js · NestJS · FastAPI · REST · WebSocket · Java · Go  
+**Frontend:** React · Next.js · TypeScript · SSR  
+**Data:** PostgreSQL · MySQL · SQLite · Prisma · SQLAlchemy · Redis · ClickHouse  
+**AI / LLM:** MCP · RAG / Retrieval · AI agents · context engineering · LLM integrations  
 **Infrastructure:** Docker · Docker Compose · Linux · Nginx / Caddy · GitHub Actions · CI/CD  
-**Testing:** Vitest · Playwright · pytest  
-**Other:** Swagger / OpenAPI · JWT / sessions · OAuth · BullMQ · S3 / MinIO · AI/LLM integrations
+**Testing:** pytest · Vitest · Playwright · integration / E2E testing  
+**Other:** Swagger / OpenAPI · JWT / sessions · OAuth · BullMQ · Kafka · S3 / MinIO
+
+## Что могу обсудить на интервью
+
+- архитектуру retrieval и context pipelines для LLM;
+- MCP и интеграцию AI-агентов с инструментами;
+- backend-архитектуру на Python / TypeScript;
+- проектирование REST API и схем данных;
+- async / queues / realtime;
+- Docker, CI/CD и production deployment;
+- подход к AI-assisted разработке: декомпозиция → реализация → review → tests → security checks.

@@ -83,6 +83,18 @@ Event-driven backend для обработки и аналитики событ�
 - golden evals для recall, citations, refusal correctness и prompt-injection regression;
 - React evidence workbench, health/readiness, metrics, CI и Compose smoke path.
 
+### [signalbridge-nest-java](https://github.com/denfry/signalbridge-nest-java) — инженерный проект
+
+Local-first pipeline для ordered device signals: UDP/TCP ingress, Kafka transport, Spring processor, PostgreSQL persistence и live dashboard.
+
+`NestJS` · `TypeScript` · `Kafka` · `Java` · `Spring Boot` · `PostgreSQL` · `WebSocket` · `React` · `Docker Compose`
+
+- bounded UDP/TCP ingress с валидацией и framed protocol;
+- idempotent event processing по `event_id` и sequence watermark per source;
+- late-event classification, DLQ metadata и readiness/metrics;
+- React dashboard с REST snapshot, live updates и явными loading/empty/error states;
+- Testcontainers integration path, Compose smoke client, CI и secret scan.
+
 ### [lk-fd-demo](https://github.com/denfry/lk-fd-demo) — fullstack проект
 
 Система управления OOH-медиа, реализованная по прикладному техническому заданию.

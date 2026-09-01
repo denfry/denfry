@@ -60,6 +60,16 @@ Event-driven backend для обработки и аналитики событ�
 - health checks и Prometheus metrics;
 - integration tests через Testcontainers.
 
+### [logscope-python](https://github.com/denfry/logscope-python) — инженерный проект
+
+Сервис ingestion и поиска структурированных логов с durable indexing pipeline.
+
+`Python` · `FastAPI` · `PostgreSQL` · `Elasticsearch` · `Redis` · `Docker` · `GitLab CI`
+
+- PostgreSQL-backed jobs с leases, retries и deterministic document IDs;
+- typed full-text, exact-filter и facet search;
+- health / readiness endpoints, Prometheus metrics и integration tests.
+
 ### [lk-fd-demo](https://github.com/denfry/lk-fd-demo) — fullstack проект
 
 Система управления OOH-медиа, реализованная по прикладному техническому заданию.

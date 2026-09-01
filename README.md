@@ -41,6 +41,14 @@ Block logging, inspection and rollback system for Forge servers.
 
 `Java` · persistence · event-driven architecture
 
+### [streamforge-go](https://github.com/denfry/streamforge-go)
+Concurrency-focused event analytics service with bounded Kafka processing and ClickHouse statistics.
+
+`Go` · Kafka · ClickHouse · PostgreSQL · Redis · Docker Compose · GitHub Actions
+
+- Bounded worker pool, backpressure, retry policy, DLQ and contiguous offset commits
+- Versioned PostgreSQL / ClickHouse migrations, health checks, Prometheus metrics and Testcontainers integration coverage
+
 ## Private / production work
 
 Source can be shown during the hiring process where appropriate.

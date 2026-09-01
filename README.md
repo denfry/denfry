@@ -70,6 +70,19 @@ Event-driven backend для обработки и аналитики событ�
 - typed full-text, exact-filter и facet search;
 - health / readiness endpoints, Prometheus metrics и integration tests.
 
+### [rag-delivery-lab](https://github.com/denfry/rag-delivery-lab) — AI-инженерный проект
+
+Локальный RAG workbench с прозрачным retrieval → answer pipeline и evidence trail для каждой выдачи.
+
+`Python` · `FastAPI` · `React` · `Qdrant` · `FastEmbed` · `Docker Compose`
+
+- детерминированный chunking и document IDs;
+- Qdrant retrieval с source filters, score threshold и bounded context;
+- extractive mode по умолчанию и опциональный OpenAI-compatible provider;
+- citation validation, refusal на недостаточных данных и защита prompt injection;
+- golden evals для recall, citations, refusal correctness и prompt-injection regression;
+- React evidence workbench, health/readiness, metrics, CI и Compose smoke path.
+
 ### [lk-fd-demo](https://github.com/denfry/lk-fd-demo) — fullstack проект
 
 Система управления OOH-медиа, реализованная по прикладному техническому заданию.

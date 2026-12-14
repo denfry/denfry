@@ -1,101 +1,140 @@
 <div align="center">
-  <img src="https://github.com/denfry.png" width="120" alt="Danila Yurkov" />
+  <img src="https://github.com/denfry.png" width="130" alt="Danila Yurkov" />
 
 # Danila Yurkov
 
-**Backend & AI engineer · Moscow**
+### Backend & AI engineer · Moscow
 
-Python · TypeScript · Go · Java · PostgreSQL · Kafka · MCP · RAG
+<a href="https://denfry.github.io"><img src="https://img.shields.io/badge/Portfolio-denfry.github.io-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://t.me/denfry"><img src="https://img.shields.io/badge/Telegram-@denfry-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+<img src="https://img.shields.io/badge/Open_to-Backend_/_Python_/_AI_roles-2EA44F?style=for-the-badge" alt="Open to Backend / Python / AI roles" />
 
-[Portfolio](https://denfry.github.io) · [Telegram](https://t.me/denfry) · [All repositories](https://github.com/denfry?tab=repositories&type=source)
 </div>
 
-I'm looking for **Backend / Python / AI developer roles (Junior+ to Middle-)**.
+---
 
-- **#2 contributor to [rustyfiles](https://github.com/gelenmedya/rustyfiles)** (★9.6k), a Rust file manager for Windows and macOS: 43 merged pull requests.
-- **Production software for a municipal housing and utilities company.** A live dispatch for heating and water sites, plus a task and document system with Windows and Android apps.
-- **Tools for AI coding agents:** [codebase-index](https://github.com/denfry/codebase-index), [mcpfabric](https://github.com/denfry/mcpfabric), [agent-sync](https://github.com/denfry/agent-sync).
+<table>
+<tr>
+<td width="33%" valign="top">
 
-## Work
+### 🏭 Production
+In-house developer at a municipal housing & utilities company **since 2024**. A live dispatch for heating and water sites, a task & document system, Windows and Android apps.
 
-### Internal software · municipal housing & utilities company, Moscow region · 2026 – now
+</td>
+<td width="33%" valign="top">
 
-I write and run the company's internal systems on top of my main role, and I'm the only developer on them. The code is private. I can walk through the architecture in an interview.
+### 🦀 Open source
+**#2 contributor** to [rustyfiles](https://github.com/gelenmedya/rustyfiles), a Rust file manager with **9.6k ★**.
+**43 merged PRs.**
 
-**Dispatch for heating and water infrastructure.** In production since October 2026, more than 25 releases.
-It shows live readings from heating substations, sewage pumping stations and water intakes, pulled from two vendor IoT clouds. Access to the clouds is read-only by design: the dispatch watches and never controls. On top of that it has alarms, trends, a map, TV wall screens, a Telegram bot for alerts, summaries and sign-in, and a Windows app with signed auto-updates. The server runs on plain Node.js with no third-party packages, and nothing ships until CI is green.
+</td>
+<td width="33%" valign="top">
 
-`Node.js` · `TypeScript` · `React` · `Electron` · `Telegram Bot API` · `GitHub Actions`
+### 🤖 AI tooling
+Tools for AI coding agents: [codebase-index](https://github.com/denfry/codebase-index), [mcpfabric](https://github.com/denfry/mcpfabric), [agent-sync](https://github.com/denfry/agent-sync). MCP, retrieval, multi-agent work.
 
-**Task and document workflow system.** The first release is being prepared for a pilot in one or two departments.
-It covers the org structure, accounts and roles, tasks with attachments, and document editing in the browser through Collabora over WOPI. The Windows and Android apps update themselves. Server tests each get a fresh PostgreSQL database and drop it afterwards.
+</td>
+</tr>
+</table>
 
-`Fastify` · `PostgreSQL` · `React` · `zod` · `Electron` · `Capacitor` · `Docker Compose`
+## 💼 Work
 
-## Open source
+### Municipal housing & utilities company · Moscow region · 2024 – now
 
-### Contributions
+I build and run the company's internal software alongside my main role, as its only developer. The code is private, and I'm happy to walk through the architecture in an interview.
 
-**[gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles)** · Rust · ★9.6k · 43 merged PRs, second by commits after the author
+#### 🌡️ Dispatch for heating and water infrastructure
+![status](https://img.shields.io/badge/status-in_production-2EA44F?style=flat-square) ![releases](https://img.shields.io/badge/releases-26-blue?style=flat-square)
 
-- **Disk usage:** a Duplicates tab that moves extra copies to the Recycle Bin, folder sizes that update after a delete or paste, and WSL sizes that skip `/proc`, `/sys` and the Windows drives.
-- **SFTP:** browse a server's folders in a tab.
-- **Dock:** taskbar badges on app icons, a live Recycle Bin icon, and an option to open a task-manager add-on instead of Windows' Task Manager.
-- **Release engineering:** x64 and ARM64 build side by side from the committed `Cargo.lock`, the release build runs alongside the tests, and CI restores compiled dependencies from `main`'s caches.
-- **Test reliability:** fixed tests that failed on busy machines, behind VPNs, on GPUs that round differently, and on Windows without the needed codec.
+- Live readings from heating substations, sewage pumping stations and water intakes, pulled from **two vendor IoT clouds**
+- **Read-only by design:** the dispatch watches and never controls
+- Alarms, trends, a map, TV wall screens, a **Telegram bot** for alerts and sign-in
+- **Windows app** with signed auto-updates; the server runs on plain Node.js with **zero third-party packages**
+- Nothing ships until CI is green
 
-**[nvidium](https://github.com/denfry/nvidium)**: a community fork of MCRcortex/nvidium (GPU terrain rendering for Minecraft through NVIDIA mesh shaders), with 19 of my commits on top.
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white) ![Telegram](https://img.shields.io/badge/Telegram_Bot_API-26A5E4?style=flat-square&logo=telegram&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-### My projects
+#### 📋 Task and document workflow system
+![status](https://img.shields.io/badge/status-pilot_in_preparation-F0A30A?style=flat-square)
 
-**[codebase-index](https://github.com/denfry/codebase-index)** · Python · ★15
-A local code map for Claude Code, Codex, OpenCode and MCP clients. It indexes a repository into SQLite, pulls symbols and dependencies out with Tree-sitter, and hands the agent ranked `file:line` context in place of a wide grep. It also does impact analysis, diff-aware impact and token-budgeted retrieval, and it needs no network by default.
-On one ~55k LOC Java codebase it reached **70% Recall@3 against 40% for `rg` plus a window, with about 13× less context**. That is one published benchmark, not a general claim.
+- Org structure, accounts and roles, tasks with attachments
+- Document editing in the browser through **Collabora (WOPI)**
+- **Windows and Android apps** that update themselves
+- Server tests each get a fresh PostgreSQL database and drop it afterwards
 
-**[mcpfabric](https://github.com/denfry/mcpfabric)** · TypeScript, Java · ★28 · [Modrinth](https://modrinth.com/mod/mcpfabric)
-A Fabric/NeoForge mod that lets AI agents control and observe a running Minecraft game over MCP: movement, building, crafting, inventories, screenshots, and memory that persists between sessions.
+![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white) ![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white) ![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-**[agent-sync](https://github.com/denfry/agent-sync)** · Python
-Coordinates several AI coding-agent sessions in one repository: a shared task board, file locks with TTL, messages, decisions, and Claude Code hooks that block conflicting edits. It runs on SQLite with no server.
+## 🦀 Open source contributions
 
-**[claude-skills](https://github.com/denfry/claude-skills)** · Python · ★11
-Claude Code skills that make answers 30–50% shorter, measured with an A/B eval harness at a 100% assertion pass rate.
+### [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles)
 
-### Backend projects
+![stars](https://img.shields.io/github/stars/gelenmedya/rustyfiles?style=flat-square&logo=github&label=stars) ![merged PRs](https://img.shields.io/badge/my_merged_PRs-43-8957E5?style=flat-square&logo=github) ![rank](https://img.shields.io/badge/contributor-%232_by_commits-8957E5?style=flat-square) ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 
-I built these to show specific techniques end to end. Each has tests, CI and a Docker Compose setup.
-
-| Project | What it shows |
+| Area | What I shipped |
 |---|---|
-| [streamforge-go](https://github.com/denfry/streamforge-go) | Go, Kafka, ClickHouse: a bounded worker pool with backpressure, retries and a DLQ, and contiguous per-partition offset commits |
-| [rag-delivery-lab](https://github.com/denfry/rag-delivery-lab) | Python, Qdrant, FastAPI: RAG with citation checks, refusal when evidence is thin, prompt-injection guards and golden evals |
-| [logscope-python](https://github.com/denfry/logscope-python) | FastAPI, PostgreSQL, Elasticsearch: a durable indexing queue with leases and retries, faceted search |
-| [signalbridge-nest-java](https://github.com/denfry/signalbridge-nest-java) | NestJS, Kafka, Spring Boot: UDP/TCP ingress, idempotent ordered processing, late-event handling, a live dashboard |
-| [lk-fd-demo](https://github.com/denfry/lk-fd-demo) | Next.js, Prisma, PostgreSQL: a client cabinet built from a real spec, with roles, a map, XLSX import/export and Playwright tests |
+| 💽 **Disk usage** | Duplicates tab that moves extra copies to the Recycle Bin · live folder sizes after delete/paste · WSL sizes without `/proc`, `/sys` and Windows drives |
+| 🌐 **SFTP** | Browsing a server's folders in a tab |
+| 🧭 **Dock** | Taskbar badges on app icons · live Recycle Bin icon · task-manager add-on instead of Windows' Task Manager |
+| 🚀 **Release engineering** | x64 + ARM64 built side by side · release build in parallel with tests · dependency caches from `main` |
+| 🧪 **Test reliability** | Fixed flaky tests on busy machines, behind VPNs, on GPUs that round differently, on Windows without a codec |
 
-### Also
+Also: [**nvidium**](https://github.com/denfry/nvidium), a community fork of MCRcortex/nvidium (GPU terrain rendering for Minecraft via NVIDIA mesh shaders), with 19 of my commits on top.
+
+## 🤖 My projects
+
+| Project | | What it does |
+|---|---|---|
+| [**codebase-index**](https://github.com/denfry/codebase-index) | ![stars](https://img.shields.io/github/stars/denfry/codebase-index?style=flat-square&label=★) ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) | Local code map for Claude Code, Codex and MCP clients: SQLite + Tree-sitter, ranked `file:line` context, impact analysis. **70% Recall@3 vs 40% for `rg`, ~13× less context** on a 55k LOC benchmark |
+| [**mcpfabric**](https://github.com/denfry/mcpfabric) | ![stars](https://img.shields.io/github/stars/denfry/mcpfabric?style=flat-square&label=★) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) | Fabric/NeoForge mod that lets AI agents play Minecraft over MCP: movement, building, crafting, screenshots, persistent memory · [Modrinth](https://modrinth.com/mod/mcpfabric) |
+| [**agent-sync**](https://github.com/denfry/agent-sync) | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) | Several AI agents in one repo without conflicts: task board, file locks, messages, hooks that block clashing edits |
+| [**claude-skills**](https://github.com/denfry/claude-skills) | ![stars](https://img.shields.io/github/stars/denfry/claude-skills?style=flat-square&label=★) ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) | Claude Code skills: answers 30–50% shorter at a 100% assertion pass rate, measured with an A/B eval harness |
+
+## ⚙️ Backend projects
+
+Built to show specific techniques end to end. Each has tests, CI and Docker Compose.
+
+| Project | Stack | What it shows |
+|---|---|---|
+| [**streamforge-go**](https://github.com/denfry/streamforge-go) | ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![Kafka](https://img.shields.io/badge/-Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white) ![ClickHouse](https://img.shields.io/badge/-ClickHouse-FFCC01?style=flat-square&logo=clickhouse&logoColor=black) | Bounded worker pool with backpressure, retries, DLQ, per-partition offset commits |
+| [**rag-delivery-lab**](https://github.com/denfry/rag-delivery-lab) | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Qdrant](https://img.shields.io/badge/-Qdrant-DC244C?style=flat-square) | RAG with citation checks, refusal on thin evidence, prompt-injection guards, golden evals |
+| [**logscope-python**](https://github.com/denfry/logscope-python) | ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Elasticsearch](https://img.shields.io/badge/-Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white) | Durable indexing queue with leases and retries, faceted search |
+| [**signalbridge-nest-java**](https://github.com/denfry/signalbridge-nest-java) | ![NestJS](https://img.shields.io/badge/-NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![Spring](https://img.shields.io/badge/-Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Kafka](https://img.shields.io/badge/-Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white) | UDP/TCP ingress, idempotent ordered processing, late events, live dashboard |
+| [**lk-fd-demo**](https://github.com/denfry/lk-fd-demo) | ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Prisma](https://img.shields.io/badge/-Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) | Client cabinet from a real spec: roles, map, XLSX import/export, Playwright tests |
+
+<details>
+<summary><b>🧰 More projects</b> (desktop apps, Minecraft server tooling)</summary>
+
+<br />
 
 | Project | What it is |
 |---|---|
 | [pdfsmith](https://github.com/denfry/pdfsmith) | PDF viewer and editor for Windows (Rust, wgpu, egui) |
-| [WindowsCleaner](https://github.com/denfry/WindowsCleaner) | Windows cleanup and tuning with a real dry run and undo (PowerShell) · ★17 |
-| [tracewell](https://github.com/denfry/tracewell) | Windows diagnostics built on real PDH/ETW/SMART measurements (C++/WinAPI) |
-| [PluginGuard](https://github.com/denfry/PluginGuard) | Static security analysis of Minecraft plugins and mods: bytecode, malware signatures, obfuscation (Java) |
-| [tessera](https://github.com/denfry/tessera) | A Folia fork for large survival servers (Java) |
-| [AquaGuard](https://github.com/denfry/AquaGuard) · [TerraForge](https://github.com/denfry/TerraForge) | Block logging with rollback, and real-Earth terrain for Minecraft servers (Java) |
+| [WindowsCleaner](https://github.com/denfry/WindowsCleaner) ![stars](https://img.shields.io/github/stars/denfry/WindowsCleaner?style=flat-square&label=★) | Windows cleanup and tuning with a real dry run and undo (PowerShell) |
+| [tracewell](https://github.com/denfry/tracewell) | Windows diagnostics on real PDH/ETW/SMART measurements (C++/WinAPI) |
+| [PluginGuard](https://github.com/denfry/PluginGuard) | Static security analysis of Minecraft plugins and mods (Java) |
+| [tessera](https://github.com/denfry/tessera) | Folia fork for large survival servers (Java) |
+| [AquaGuard](https://github.com/denfry/AquaGuard) | Block logging with rollback for modded servers (Java) |
+| [TerraForge](https://github.com/denfry/TerraForge) | Real-Earth terrain for Minecraft Paper (Java) |
 
-## Private projects
+</details>
 
-**Politernal.** The production web platform and server plugins behind a Minecraft network: accounts, a shop, an admin panel, bots and integrations. I handle the schema, migrations, CI/CD, health checks and production incidents.
-`Next.js` · `TypeScript` · `PostgreSQL` · `Prisma` · `Java` · `Docker Compose`
+<details>
+<summary><b>🔒 Private projects</b></summary>
 
-**VibeForge.** An agentic coding platform that takes an idea through requirements, architecture and backlog to agent-driven implementation. I designed it and wrote the backend: an agent framework with a provider abstraction, queues, realtime and infrastructure.
-`NestJS` · `Next.js` · `PostgreSQL` · `Redis` · `BullMQ` · `WebSocket`
+<br />
 
-## Stack
+**Politernal** · production web platform and server plugins for a Minecraft network: accounts, shop, admin panel, bots, integrations. Schema, migrations, CI/CD, health checks, incidents.
 
-**Backend:** Python (FastAPI) · TypeScript (Node.js, NestJS, Fastify) · Go · Java (Spring Boot)  
-**Data:** PostgreSQL · SQLite · Redis · ClickHouse · Kafka · Elasticsearch · Qdrant  
-**AI / LLM:** MCP · RAG · AI agents · context engineering · evals  
-**Apps:** React · Next.js · Electron · Capacitor · Rust (egui)  
-**Infra and quality:** Docker · Linux · GitHub Actions · pytest · Vitest · Playwright · Testcontainers
+**VibeForge** · agentic coding platform: idea → requirements → architecture → backlog → agent-driven implementation. Agent framework with provider abstraction, queues, realtime.
+
+</details>
+
+## 🛠️ Stack
+
+| | |
+|---|---|
+| **Backend** | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white) |
+| **Data** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white) ![Kafka](https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white) ![ClickHouse](https://img.shields.io/badge/ClickHouse-FFCC01?style=for-the-badge&logo=clickhouse&logoColor=black) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white) |
+| **AI / LLM** | ![MCP](https://img.shields.io/badge/MCP-111111?style=for-the-badge&logo=modelcontextprotocol&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-6E40C9?style=for-the-badge) ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge) ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white) |
+| **Apps** | ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![Electron](https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white) |
+| **Infra & QA** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white) |

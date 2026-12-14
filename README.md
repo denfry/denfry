@@ -3,165 +3,99 @@
 
 # Danila Yurkov
 
-**Backend & AI Engineer**
+**Backend & AI engineer · Moscow**
 
-Python · TypeScript · Java · Go · Node.js · FastAPI · NestJS · PostgreSQL · LLM tooling · MCP · RAG
+Python · TypeScript · Go · Java · PostgreSQL · Kafka · MCP · RAG
 
-[Portfolio](https://denfry.github.io) · [All repositories](https://github.com/denfry?tab=repositories)
+[Portfolio](https://denfry.github.io) · [Telegram](https://t.me/denfry) · [All repositories](https://github.com/denfry?tab=repositories&type=source)
 </div>
 
-## About
+I'm looking for **Backend / Python / AI developer roles (Junior+ to Middle-)**.
 
-I build backend and AI systems: APIs, data layers, integrations, AI agents, retrieval and context infrastructure, realtime services, and internal automation.
+- **#2 contributor to [rustyfiles](https://github.com/gelenmedya/rustyfiles)** (★9.6k), a Rust file manager for Windows and macOS: 43 merged pull requests.
+- **Production software for a municipal housing and utilities company.** A live dispatch for heating and water sites, plus a task and document system with Windows and Android apps.
+- **Tools for AI coding agents:** [codebase-index](https://github.com/denfry/codebase-index), [mcpfabric](https://github.com/denfry/mcpfabric), [agent-sync](https://github.com/denfry/agent-sync).
 
-I use **Claude Code and Codex** as part of my engineering process, from breaking down requirements and designing architecture to review, testing, and deployment. My main interests are **agentic systems, context engineering, MCP, RAG, and tooling that lets AI agents work with large codebases**.
+## Work
 
-I'm open to **Backend / Python / AI Developer roles (Junior+ to Middle-)** and strong engineering internships.
+### Internal software · municipal housing & utilities company, Moscow region · 2026 – now
 
-## Featured projects
+I write and run the company's internal systems on top of my main role, and I'm the only developer on them. The code is private. I can walk through the architecture in an interview.
 
-### [codebase-index](https://github.com/denfry/codebase-index): open source
+**Dispatch for heating and water infrastructure.** In production since October 2026, more than 25 releases.
+It shows live readings from heating substations, sewage pumping stations and water intakes, pulled from two vendor IoT clouds. Access to the clouds is read-only by design: the dispatch watches and never controls. On top of that it has alarms, trends, a map, TV wall screens, a Telegram bot for alerts, summaries and sign-in, and a Windows app with signed auto-updates. The server runs on plain Node.js with no third-party packages, and nothing ships until CI is green.
 
-A local retrieval and context layer for **Claude Code, Codex, OpenCode and MCP clients**. It indexes a repository, extracts symbols and dependencies with Tree-sitter, and gives an AI agent relevant context with exact `file:line` references.
+`Node.js` · `TypeScript` · `React` · `Electron` · `Telegram Bot API` · `GitHub Actions`
 
-`Python` · `SQLite / FTS5` · `Tree-sitter` · `MCP` · `Hybrid / vector retrieval`
+**Task and document workflow system.** The first release is being prepared for a pilot in one or two departments.
+It covers the org structure, accounts and roles, tasks with attachments, and document editing in the browser through Collabora over WOPI. The Windows and Android apps update themselves. Server tests each get a fresh PostgreSQL database and drop it afterwards.
 
-- hybrid retrieval with opt-in vector search;
-- symbol, call, import and inheritance graph;
-- impact analysis and diff-aware impact analysis;
-- token-budgeted retrieval and skeletonized context;
-- CLI, skills/plugins and an MCP server;
-- runs locally with no network access by default.
+`Fastify` · `PostgreSQL` · `React` · `zod` · `Electron` · `Capacitor` · `Docker Compose`
 
-**Measured benchmark:** on one real ~55k LOC Java codebase, **Recall@3 was 70% vs 40% for `rg` + window**, with roughly **13x less answer context**. This applies only to the published benchmark and is not claimed as a general result.
+## Open source
 
-### [agent-sync](https://github.com/denfry/agent-sync): open source
+### Contributions
 
-Coordinates several AI coding-agent sessions working in one repository.
+**[gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles)** · Rust · ★9.6k · 43 merged PRs, second by commits after the author
 
-`Python` · `SQLite` · `Claude Code skills / hooks`
+- **Disk usage:** a Duplicates tab that moves extra copies to the Recycle Bin, folder sizes that update after a delete or paste, and WSL sizes that skip `/proc`, `/sys` and the Windows drives.
+- **SFTP:** browse a server's folders in a tab.
+- **Dock:** taskbar badges on app icons, a live Recycle Bin icon, and an option to open a task-manager add-on instead of Windows' Task Manager.
+- **Release engineering:** x64 and ARM64 build side by side from the committed `Cargo.lock`, the release build runs alongside the tests, and CI restores compiled dependencies from `main`'s caches.
+- **Test reliability:** fixed tests that failed on busy machines, behind VPNs, on GPUs that round differently, and on Windows without the needed codec.
 
-- shared task board with dependencies;
-- file and resource locks with TTL;
-- messaging and shared state between agents;
-- activity log and architecture decision records;
-- Claude Code hooks that prevent conflicting edits;
-- live operator console for parallel agent work.
+**[nvidium](https://github.com/denfry/nvidium)**: a community fork of MCRcortex/nvidium (GPU terrain rendering for Minecraft through NVIDIA mesh shaders), with 19 of my commits on top.
 
-### [mcpfabric](https://github.com/denfry/mcpfabric): open source
+### My projects
 
-A Fabric/NeoForge mod that lets AI agents control and observe a running Minecraft: Java Edition game over MCP (1.21.1+).
+**[codebase-index](https://github.com/denfry/codebase-index)** · Python · ★15
+A local code map for Claude Code, Codex, OpenCode and MCP clients. It indexes a repository into SQLite, pulls symbols and dependencies out with Tree-sitter, and hands the agent ranked `file:line` context in place of a wide grep. It also does impact analysis, diff-aware impact and token-budgeted retrieval, and it needs no network by default.
+On one ~55k LOC Java codebase it reached **70% Recall@3 against 40% for `rg` plus a window, with about 13× less context**. That is one published benchmark, not a general claim.
 
-`TypeScript` · `MCP` · `Fabric` · `NeoForge`
+**[mcpfabric](https://github.com/denfry/mcpfabric)** · TypeScript, Java · ★28 · [Modrinth](https://modrinth.com/mod/mcpfabric)
+A Fabric/NeoForge mod that lets AI agents control and observe a running Minecraft game over MCP: movement, building, crafting, inventories, screenshots, and memory that persists between sessions.
 
-### [streamforge-go](https://github.com/denfry/streamforge-go): engineering project
+**[agent-sync](https://github.com/denfry/agent-sync)** · Python
+Coordinates several AI coding-agent sessions in one repository: a shared task board, file locks with TTL, messages, decisions, and Claude Code hooks that block conflicting edits. It runs on SQLite with no server.
 
-Event-driven backend for event processing and analytics, focused on concurrency and reliability.
+**[claude-skills](https://github.com/denfry/claude-skills)** · Python · ★11
+Claude Code skills that make answers 30–50% shorter, measured with an A/B eval harness at a 100% assertion pass rate.
 
-`Go` · `Kafka` · `ClickHouse` · `PostgreSQL` · `Redis` · `Docker Compose`
+### Backend projects
 
-- bounded worker pool with backpressure;
-- retries and a dead-letter topic;
-- contiguous per-partition offset tracking;
-- PostgreSQL and ClickHouse migrations;
-- health checks and Prometheus metrics;
-- integration tests with Testcontainers.
+I built these to show specific techniques end to end. Each has tests, CI and a Docker Compose setup.
 
-### [logscope-python](https://github.com/denfry/logscope-python): engineering project
+| Project | What it shows |
+|---|---|
+| [streamforge-go](https://github.com/denfry/streamforge-go) | Go, Kafka, ClickHouse: a bounded worker pool with backpressure, retries and a DLQ, and contiguous per-partition offset commits |
+| [rag-delivery-lab](https://github.com/denfry/rag-delivery-lab) | Python, Qdrant, FastAPI: RAG with citation checks, refusal when evidence is thin, prompt-injection guards and golden evals |
+| [logscope-python](https://github.com/denfry/logscope-python) | FastAPI, PostgreSQL, Elasticsearch: a durable indexing queue with leases and retries, faceted search |
+| [signalbridge-nest-java](https://github.com/denfry/signalbridge-nest-java) | NestJS, Kafka, Spring Boot: UDP/TCP ingress, idempotent ordered processing, late-event handling, a live dashboard |
+| [lk-fd-demo](https://github.com/denfry/lk-fd-demo) | Next.js, Prisma, PostgreSQL: a client cabinet built from a real spec, with roles, a map, XLSX import/export and Playwright tests |
 
-Structured log ingestion and search service with a durable indexing pipeline.
-
-`Python` · `FastAPI` · `PostgreSQL` · `Elasticsearch` · `Redis` · `Docker` · `GitLab CI`
-
-- PostgreSQL-backed jobs with leases, retries and deterministic document IDs;
-- typed full-text, exact-filter and facet search;
-- health and readiness endpoints, Prometheus metrics, integration tests.
-
-### [rag-delivery-lab](https://github.com/denfry/rag-delivery-lab): AI engineering project
-
-A local RAG workbench with a transparent retrieval-to-answer pipeline and an evidence trail for every result.
-
-`Python` · `FastAPI` · `React` · `Qdrant` · `FastEmbed` · `Docker Compose`
-
-- deterministic chunking and document IDs;
-- Qdrant retrieval with source filters, score threshold and bounded context;
-- extractive mode by default, optional OpenAI-compatible provider;
-- citation validation, refusal on insufficient evidence, prompt-injection protection;
-- golden evals for recall, citations, refusal correctness and injection regressions;
-- React evidence workbench, health/readiness, metrics, CI and Compose smoke path.
-
-### [signalbridge-nest-java](https://github.com/denfry/signalbridge-nest-java): engineering project
-
-Local-first pipeline for ordered device signals: UDP/TCP ingress, Kafka transport, a Spring processor, PostgreSQL persistence and a live dashboard.
-
-`NestJS` · `TypeScript` · `Kafka` · `Java` · `Spring Boot` · `PostgreSQL` · `WebSocket` · `React`
-
-- bounded UDP/TCP ingress with validation and a framed protocol;
-- idempotent processing by `event_id` with a per-source sequence watermark;
-- late-event classification, DLQ metadata, readiness and metrics;
-- React dashboard with REST snapshot, live updates, and explicit loading/empty/error states;
-- Testcontainers integration tests, Compose smoke client, CI and secret scan.
-
-### [lk-fd-demo](https://github.com/denfry/lk-fd-demo): full-stack project
-
-An out-of-home advertising management system built from a real-world functional spec.
-
-`Next.js 16` · `React` · `TypeScript` · `PostgreSQL` · `Prisma` · `Auth.js` · `Vitest` · `Playwright`
-
-- CLIENT / ADMIN roles and protected routes;
-- REST API, CRUD and server-side business logic;
-- map, filtering, calendar scenarios and calculations;
-- CSV/XLSX import with idempotent upsert, and Excel export;
-- unit and E2E tests.
-
-## More open source
+### Also
 
 | Project | What it is |
 |---|---|
-| [pdfsmith](https://github.com/denfry/pdfsmith) | Fast PDF viewer and editor for Windows (Rust, wgpu) |
-| [WindowsCleaner](https://github.com/denfry/WindowsCleaner) | Registry-driven Windows cleaner and optimizer with real `-WhatIf` dry-run (PowerShell) |
-| [tracewell](https://github.com/denfry/tracewell) | Honest Windows diagnostics with real measurements (C++/WinAPI) |
-| [PluginGuard](https://github.com/denfry/PluginGuard) | Static security analysis for Minecraft plugins and mods (Java) |
-| [AquaGuard](https://github.com/denfry/AquaGuard) | Block logging and rollback for modded Minecraft servers (Java) |
-| [TerraForge](https://github.com/denfry/TerraForge) | Real-Earth terrain generation for Minecraft Paper (Java) |
-| [claude-skills](https://github.com/denfry/claude-skills) | Token-efficiency skills for Claude Code with an A/B eval harness |
+| [pdfsmith](https://github.com/denfry/pdfsmith) | PDF viewer and editor for Windows (Rust, wgpu, egui) |
+| [WindowsCleaner](https://github.com/denfry/WindowsCleaner) | Windows cleanup and tuning with a real dry run and undo (PowerShell) · ★17 |
+| [tracewell](https://github.com/denfry/tracewell) | Windows diagnostics built on real PDH/ETW/SMART measurements (C++/WinAPI) |
+| [PluginGuard](https://github.com/denfry/PluginGuard) | Static security analysis of Minecraft plugins and mods: bytecode, malware signatures, obfuscation (Java) |
+| [tessera](https://github.com/denfry/tessera) | A Folia fork for large survival servers (Java) |
+| [AquaGuard](https://github.com/denfry/AquaGuard) · [TerraForge](https://github.com/denfry/TerraForge) | Block logging with rollback, and real-Earth terrain for Minecraft servers (Java) |
 
-## Closed-source and production projects
+## Private projects
 
-Some source code is private. I'm happy to walk through the architecture and show relevant parts in a technical interview.
+**Politernal.** The production web platform and server plugins behind a Minecraft network: accounts, a shop, an admin panel, bots and integrations. I handle the schema, migrations, CI/CD, health checks and production incidents.
+`Next.js` · `TypeScript` · `PostgreSQL` · `Prisma` · `Java` · `Docker Compose`
 
-### VibeForge: private project
+**VibeForge.** An agentic coding platform that takes an idea through requirements, architecture and backlog to agent-driven implementation. I designed it and wrote the backend: an agent framework with a provider abstraction, queues, realtime and infrastructure.
+`NestJS` · `Next.js` · `PostgreSQL` · `Redis` · `BullMQ` · `WebSocket`
 
-An agentic coding platform covering the path from idea and requirements to architecture, backlog, AI-agent orchestration, and deployment infrastructure.
+## Stack
 
-`NestJS` · `TypeScript` · `Next.js` · `React` · `Prisma` · `PostgreSQL` · `Redis` · `BullMQ` · `WebSocket` · `Docker`
-
-My scope: project architecture and the backend/full-stack implementation, including an AI-agent framework with provider abstraction, API, queues, realtime, integrations, deployment, and the infrastructure layer.
-
-### Politernal: production platform
-
-A web platform with accounts, a shop, admin tooling, bots and external integrations, plus the Minecraft server plugins behind a live multiplayer network.
-
-`Next.js` · `React` · `TypeScript` · `PostgreSQL` · `Prisma` · `Java` · `Docker Compose` · `GitHub Actions`
-
-Hands-on production operations: database migrations, CI/CD, health checks, integrations, incident fixes, and deployment on Linux/VDS.
-
-## Tech
-
-**Backend:** Python · TypeScript · Node.js · NestJS · FastAPI · REST · WebSocket · Java · Go  
-**Frontend:** React · Next.js · TypeScript · SSR  
-**Data:** PostgreSQL · MySQL · SQLite · Prisma · SQLAlchemy · Redis · ClickHouse  
-**AI / LLM:** MCP · RAG / retrieval · AI agents · context engineering · LLM integrations  
-**Infrastructure:** Docker · Docker Compose · Linux · Nginx / Caddy · GitHub Actions · CI/CD  
-**Testing:** pytest · Vitest · Playwright · integration / E2E testing  
-**Other:** OpenAPI · JWT / sessions · OAuth · BullMQ · Kafka · S3 / MinIO
-
-## Happy to discuss
-
-- retrieval and context pipelines for LLMs;
-- MCP and integrating AI agents with tools;
-- backend architecture in Python / TypeScript;
-- REST API and data model design;
-- async work, queues and realtime;
-- Docker, CI/CD and production deployment;
-- AI-assisted development: decompose → implement → review → test → security checks.
+**Backend:** Python (FastAPI) · TypeScript (Node.js, NestJS, Fastify) · Go · Java (Spring Boot)  
+**Data:** PostgreSQL · SQLite · Redis · ClickHouse · Kafka · Elasticsearch · Qdrant  
+**AI / LLM:** MCP · RAG · AI agents · context engineering · evals  
+**Apps:** React · Next.js · Electron · Capacitor · Rust (egui)  
+**Infra and quality:** Docker · Linux · GitHub Actions · pytest · Vitest · Playwright · Testcontainers

@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="assets/backend.png" width="100%" alt="denfry — server racks, a network switch and a cat on the night shift" />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/backend.png" />
+    <img src="assets/backend.gif" width="100%" alt="denfry — server racks, a network switch and a cat on the night shift" />
+  </picture>
 </p>
 
 ## Danila Yurkov

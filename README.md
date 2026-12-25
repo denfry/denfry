@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/moscow.png" width="100%" alt="denfry — Moscow City at sunset, seen from across the river" />
+  <img src="assets/backend.png" width="100%" alt="denfry — server racks, a network switch and a cat on the night shift" />
 </p>
 
 **Danila Yurkov** · Backend engineer

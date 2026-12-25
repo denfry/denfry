@@ -1,4 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+  <style>
+    @keyframes move {
+      0% { stroke-dashoffset:38 }
+      72%,100% { stroke-dashoffset:0 }
+    }
+    path { transform-origin:9px 9px; stroke-dasharray:32 6; animation:move 4s ease-in-out -4s infinite }
+  </style>
   <rect width="20" height="20" rx="4" fill="#104337"/>
   <path d="M2 11h4l2-6 3 11 2-7 2 2h3" fill="none" stroke="#8bf5ba" stroke-width="1.5" stroke-linejoin="round"/>
 </svg>

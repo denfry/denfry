@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="99" height="30" viewBox="0 0 99 30">
+  <title>Open to work</title>
+  <rect x=".5" y=".5" width="98" height="29" rx="7" fill="#103329" stroke="#2b6552"/>
+  <g transform="translate(4 6)">
+      <path fill="#6cff9e" d="M6 2h6v2H6zM4 4h10v2H4zM2 6h14v2H2zM2 8h14v2H2zM2 10h14v2H2zM4 12h10v2H4zM6 14h6v2H6z"/>
+    </g>
+  <text x="23" y="19" font-family="Arial, sans-serif" font-size="12" font-weight="bold" textLength="69" lengthAdjust="spacingAndGlyphs" fill="#e2ffed">Open to work</text>
+</svg>

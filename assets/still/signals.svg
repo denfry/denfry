@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="157" height="34" viewBox="0 0 157 34">
+  <title>SignalBridge</title>
+  <rect x=".5" y=".5" width="156" height="33" rx="7" fill="#0d2924" stroke="#2b6552"/>
+  <g transform="translate(7 8)">
+      <path fill="#86e9cd" d="M6 0h2v2H6zM6 2h2v2H6zM4 4h4v2H4zM4 6h4v2H4zM0 8h6v2H0zM8 8h2v2H8zM8 10h2v2H8zM8 12h2v2H8zM8 14h2v2H8zM8 16h2v2H8z"/>
+      <path fill="#dcfddd" d="M12 4h2v2H12zM12 6h2v2H12zM10 8h4v2H10zM16 8h2v2H16zM12 10h2v2H12zM12 12h2v2H12z"/>
+    </g>
+  <text x="34" y="22" font-family="Consolas, Liberation Mono, monospace" font-size="14" font-weight="bold" textLength="96" lengthAdjust="spacingAndGlyphs" fill="#86e9cd">SignalBridge</text>
+</svg>

@@ -1,6 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="81" height="28" viewBox="0 0 81 28">
   <title>Docker</title>
+  <style>
+    @keyframes move {
+      0%,16%,100% { transform:none }
+      6% { transform:translateY(-2px) rotate(-10deg) }
+      11% { transform:rotate(6deg) }
+    }
+    .glyph { transform-origin:9px 9px; animation:move 8s ease-in-out -1s infinite }
+  </style>
   <rect x=".5" y=".5" width="80" height="27" rx="6" fill="#0c211f" stroke="#245247"/>
-  <g transform="translate(7,5)" fill="#7ce8ae"><path d="M0 10h13q2 0 2-4l1 2h2l-3 3Q6 21 0 10"/> <rect x="1" y="7" width="2.5" height="2.5"/><rect x="4" y="7" width="2.5" height="2.5"/><rect x="4" y="4" width="2.5" height="2.5"/><rect x="7" y="7" width="2.5" height="2.5"/><rect x="7" y="4" width="2.5" height="2.5"/><rect x="7" y="1" width="2.5" height="2.5"/><rect x="10" y="7" width="2.5" height="2.5"/></g>
+  <g transform="translate(7,5)" fill="#7ce8ae"><g class="glyph"><path d="M0 10h13q2 0 2-4l1 2h2l-3 3Q6 21 0 10"/> <rect x="1" y="7" width="2.5" height="2.5"/><rect x="4" y="7" width="2.5" height="2.5"/><rect x="4" y="4" width="2.5" height="2.5"/><rect x="7" y="7" width="2.5" height="2.5"/><rect x="7" y="4" width="2.5" height="2.5"/><rect x="7" y="1" width="2.5" height="2.5"/><rect x="10" y="7" width="2.5" height="2.5"/></g></g>
   <text x="31" y="18.5" font-family="Arial, sans-serif" font-size="13" textLength="41" lengthAdjust="spacingAndGlyphs" fill="#d2f3dd">Docker</text>
 </svg>

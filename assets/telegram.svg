@@ -1,6 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="88" height="30" viewBox="0 0 88 30">
   <title>Telegram</title>
+  <style>
+    @keyframes move {
+      0%,16%,100% { transform:none }
+      4% { transform:translate(-1px,1px) }
+      9% { transform:translate(3px,-3px) rotate(6deg) }
+    }
+    .glyph { transform-origin:9px 9px; animation:move 8s ease-in-out -6.55s infinite }
+  </style>
   <rect x=".5" y=".5" width="87" height="29" rx="7" fill="#103329" stroke="#2b6552"/>
-  <g transform="translate(4 6)"><rect x="16" y="0" width="2" height="2" fill="#6eedbd"/><rect x="12" y="2" width="2" height="2" fill="#6eedbd"/><rect x="14" y="2" width="2" height="2" fill="#6eedbd"/><rect x="16" y="2" width="2" height="2" fill="#6eedbd"/><rect x="6" y="4" width="2" height="2" fill="#6eedbd"/><rect x="8" y="4" width="2" height="2" fill="#6eedbd"/><rect x="10" y="4" width="2" height="2" fill="#6eedbd"/><rect x="12" y="4" width="2" height="2" fill="#6eedbd"/><rect x="14" y="4" width="2" height="2" fill="#6eedbd"/><rect x="16" y="4" width="2" height="2" fill="#6eedbd"/><rect x="2" y="6" width="2" height="2" fill="#6eedbd"/><rect x="4" y="6" width="2" height="2" fill="#6eedbd"/><rect x="6" y="6" width="2" height="2" fill="#6eedbd"/><rect x="8" y="6" width="2" height="2" fill="#6eedbd"/><rect x="10" y="6" width="2" height="2" fill="#6eedbd"/><rect x="12" y="6" width="2" height="2" fill="#dcfddd"/><rect x="14" y="6" width="2" height="2" fill="#6eedbd"/><rect x="16" y="6" width="2" height="2" fill="#6eedbd"/><rect x="0" y="8" width="2" height="2" fill="#6eedbd"/><rect x="2" y="8" width="2" height="2" fill="#6eedbd"/><rect x="4" y="8" width="2" height="2" fill="#6eedbd"/><rect x="6" y="8" width="2" height="2" fill="#6eedbd"/><rect x="8" y="8" width="2" height="2" fill="#dcfddd"/><rect x="10" y="8" width="2" height="2" fill="#dcfddd"/><rect x="12" y="8" width="2" height="2" fill="#6eedbd"/><rect x="14" y="8" width="2" height="2" fill="#6eedbd"/><rect x="4" y="10" width="2" height="2" fill="#6eedbd"/><rect x="6" y="10" width="2" height="2" fill="#dcfddd"/><rect x="8" y="10" width="2" height="2" fill="#dcfddd"/><rect x="10" y="10" width="2" height="2" fill="#6eedbd"/><rect x="12" y="10" width="2" height="2" fill="#6eedbd"/><rect x="14" y="10" width="2" height="2" fill="#6eedbd"/><rect x="6" y="12" width="2" height="2" fill="#dcfddd"/><rect x="8" y="12" width="2" height="2" fill="#6eedbd"/><rect x="10" y="12" width="2" height="2" fill="#6eedbd"/><rect x="12" y="12" width="2" height="2" fill="#6eedbd"/><rect x="14" y="12" width="2" height="2" fill="#6eedbd"/><rect x="6" y="14" width="2" height="2" fill="#6eedbd"/><rect x="12" y="14" width="2" height="2" fill="#6eedbd"/><rect x="14" y="14" width="2" height="2" fill="#6eedbd"/><rect x="14" y="16" width="2" height="2" fill="#6eedbd"/></g>
+  <g transform="translate(4 6)"><g class="glyph">
+      <path fill="#6eedbd" d="M16 0h2v2H16zM12 2h6v2H12zM6 4h12v2H6zM2 6h10v2H2zM14 6h4v2H14zM0 8h8v2H0zM12 8h4v2H12zM4 10h2v2H4zM10 10h6v2H10zM8 12h8v2H8zM6 14h2v2H6zM12 14h4v2H12zM14 16h2v2H14z"/>
+      <path fill="#dcfddd" d="M12 6h2v2H12zM8 8h4v2H8zM6 10h4v2H6zM6 12h2v2H6z"/>
+    </g></g>
   <text x="27" y="19" font-family="Arial, sans-serif" font-size="12" font-weight="bold" textLength="54" lengthAdjust="spacingAndGlyphs" fill="#e2ffed">Telegram</text>
 </svg>

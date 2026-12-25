@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="30" viewBox="0 0 88 30">
+  <title>Telegram</title>
+  <rect x=".5" y=".5" width="87" height="29" rx="7" fill="#103329" stroke="#2b6552"/>
+  <g transform="translate(4 6)">
+      <path fill="#6eedbd" d="M16 0h2v2H16zM12 2h6v2H12zM6 4h12v2H6zM2 6h10v2H2zM14 6h4v2H14zM0 8h8v2H0zM12 8h4v2H12zM4 10h2v2H4zM10 10h6v2H10zM8 12h8v2H8zM6 14h2v2H6zM12 14h4v2H12zM14 16h2v2H14z"/>
+      <path fill="#dcfddd" d="M12 6h2v2H12zM8 8h4v2H8zM6 10h4v2H6zM6 12h2v2H6z"/>
+    </g>
+  <text x="27" y="19" font-family="Arial, sans-serif" font-size="12" font-weight="bold" textLength="54" lengthAdjust="spacingAndGlyphs" fill="#e2ffed">Telegram</text>
+</svg>

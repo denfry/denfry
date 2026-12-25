@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="157" height="34" viewBox="0 0 157 34">
+  <title>MCPFabric</title>
+  <rect x=".5" y=".5" width="156" height="33" rx="7" fill="#0d2924" stroke="#2b6552"/>
+  <g transform="translate(7 8)">
+      <path fill="#b3ee91" d="M0 0h18v2H0zM0 2h4v2H0zM6 2h6v2H6zM14 2h4v2H14zM0 4h14v2H0zM16 4h2v2H16zM0 6h2v2H0zM4 6h2v2H4zM8 6h6v2H8zM16 6h2v2H16zM8 8h2v2H8z"/>
+      <path fill="#dcfddd" d="M4 2h2v2H4zM12 2h2v2H12zM14 4h2v2H14zM4 10h2v2H4zM12 10h2v2H12zM0 12h2v2H0zM8 12h2v2H8zM14 12h2v2H14zM4 14h2v2H4zM10 14h2v2H10zM12 16h2v2H12z"/>
+      <path fill="#35946e" d="M2 6h2v2H2zM6 6h2v2H6zM14 6h2v2H14zM0 8h8v2H0zM10 8h8v2H10zM0 10h4v2H0zM6 10h6v2H6zM14 10h4v2H14zM2 12h6v2H2zM10 12h4v2H10zM16 12h2v2H16zM0 14h4v2H0zM6 14h4v2H6zM12 14h6v2H12zM0 16h12v2H0zM14 16h4v2H14z"/>
+    </g>
+  <text x="34" y="22" font-family="Consolas, Liberation Mono, monospace" font-size="14" font-weight="bold" textLength="72" lengthAdjust="spacingAndGlyphs" fill="#b3ee91">MCPFabric</text>
+</svg>

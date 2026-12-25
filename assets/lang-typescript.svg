@@ -1,6 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="102" height="28" viewBox="0 0 102 28">
   <title>TypeScript</title>
+  <style>
+    @keyframes move {
+      0%,16%,100% { transform:none }
+      5% { transform:scale(.8) }
+      9% { transform:scale(1.12) }
+    }
+    .glyph { transform-origin:9px 9px; animation:move 8s ease-in-out -7s infinite }
+  </style>
   <rect x=".5" y=".5" width="101" height="27" rx="6" fill="#0c211f" stroke="#245247"/>
-  <g transform="translate(7,5)" fill="#7ce8ae"><rect width="17" height="17" rx="2"/><text x="2" y="14" fill="#0c211f" font-size="10" font-weight="bold" font-family="Arial">TS</text></g>
+  <g transform="translate(7,5)" fill="#7ce8ae"><g class="glyph"><rect width="17" height="17" rx="2"/><text x="2" y="14" fill="#0c211f" font-size="10" font-weight="bold" font-family="Arial">TS</text></g></g>
   <text x="31" y="18.5" font-family="Arial, sans-serif" font-size="13" textLength="62" lengthAdjust="spacingAndGlyphs" fill="#d2f3dd">TypeScript</text>
 </svg>

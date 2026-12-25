@@ -1,6 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="68" height="28" viewBox="0 0 68 28">
   <title>Java</title>
+  <style>
+    @keyframes move {
+      0%,17%,100% { transform:none; opacity:1 }
+      8% { transform:translate(1px,-3px); opacity:.25 }
+      9% { transform:translate(-1px,1px); opacity:.1 }
+    }
+    g path:first-child { transform-origin:9px 9px; animation:move 8s ease-in-out -5s infinite }
+  </style>
   <rect x=".5" y=".5" width="67" height="27" rx="6" fill="#0c211f" stroke="#245247"/>
-  <g transform="translate(7,5)" fill="#7ce8ae"><path d="M6 8C0 4 12 3 10 0c4 3-5 5-4 8m4 0C7 6 14 5 14 3c2 2-5 4-4 5M2 9h11l-1 6H4zm10 1h4q1 4-4 4v-1q3 0 3-2h-3zM1 16h14v1H1z"/></g>
+  <g transform="translate(7,5)" fill="#7ce8ae"><path d="M6 8C0 4 12 3 10 0c4 3-5 5-4 8m4 0C7 6 14 5 14 3c2 2-5 4-4 5"/><path d="M2 9h11l-1 6H4zm10 1h4q1 4-4 4v-1q3 0 3-2h-3zM1 16h14v1H1z"/></g>
   <text x="31" y="18.5" font-family="Arial, sans-serif" font-size="13" textLength="28" lengthAdjust="spacingAndGlyphs" fill="#d2f3dd">Java</text>
 </svg>

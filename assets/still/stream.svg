@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="157" height="34" viewBox="0 0 157 34">
+  <title>StreamForge</title>
+  <rect x=".5" y=".5" width="156" height="33" rx="7" fill="#0d2924" stroke="#2b6552"/>
+  <g transform="translate(7 8)">
+      <path fill="#86efaf" d="M6 0h2v2H6zM8 2h2v2H8zM0 4h12v2H0zM8 6h2v2H8zM6 8h2v2H6zM14 10h2v2H14zM8 12h10v2H8zM14 14h2v2H14z"/>
+      <path fill="#dcfddd" d="M16 2h2v2H16zM14 4h2v2H14zM12 6h2v2H12zM10 8h2v2H10zM8 10h2v2H8zM6 12h2v2H6zM4 14h2v2H4zM2 16h2v2H2z"/>
+    </g>
+  <text x="34" y="22" font-family="Consolas, Liberation Mono, monospace" font-size="14" font-weight="bold" textLength="88" lengthAdjust="spacingAndGlyphs" fill="#86efaf">StreamForge</text>
+</svg>

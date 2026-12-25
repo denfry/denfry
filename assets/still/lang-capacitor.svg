@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="98" height="28" viewBox="0 0 98 28">
+  <title>Capacitor</title>
+  <rect x=".5" y=".5" width="97" height="27" rx="6" fill="#0c211f" stroke="#245247"/>
+  <g transform="translate(7,5)" fill="#7ce8ae" color="#7ce8ae">
+    <path d="M1 3l2-2 14 14-2 2zm0 12 5-5 2 2-5 5zm9-9 5-5 2 2-5 5zM10 1h4l-2 2zM1 10l2 2-2 2z"/>
+  </g>
+  <text x="31" y="18.5" font-family="Arial, sans-serif" font-size="13" textLength="58" lengthAdjust="spacingAndGlyphs" fill="#d2f3dd">Capacitor</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="118" height="28" viewBox="0 0 118 28">
+  <title>Elasticsearch</title>
+  <rect x=".5" y=".5" width="117" height="27" rx="6" fill="#0c211f" stroke="#245247"/>
+  <g transform="translate(7,5)" fill="#7ce8ae" color="#7ce8ae">
+    <path d="M1 6A8.5 8.5 0 0 1 16 4L13 6ZM.6 7.4H11a1.6 1.6 0 0 1 0 3.2H.6zM1 12h12l3 2A8.5 8.5 0 0 1 1 12Z"/>
+  </g>
+  <text x="31" y="18.5" font-family="Arial, sans-serif" font-size="13" textLength="78" lengthAdjust="spacingAndGlyphs" fill="#d2f3dd">Elasticsearch</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="86" height="28" viewBox="0 0 86 28">
+  <title>FastAPI</title>
+  <rect x=".5" y=".5" width="85" height="27" rx="6" fill="#0c211f" stroke="#245247"/>
+  <g transform="translate(7,5)" fill="#7ce8ae" color="#7ce8ae">
+    <circle cx="9" cy="9" r="8.5" fill="currentColor"/><path fill="#0c211f" d="M11 2 4 10h4l-1 6 7-9h-4Z"/>
+  </g>
+  <text x="31" y="18.5" font-family="Arial, sans-serif" font-size="13" textLength="46" lengthAdjust="spacingAndGlyphs" fill="#d2f3dd">FastAPI</text>
+</svg>

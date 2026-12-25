@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="76" height="28" viewBox="0 0 76 28">
+  <title>pytest</title>
+  <style>
+    @keyframes move {
+      0%,6%,100% { transform:none }
+      3% { transform:scaleY(.7) }
+    }
+    .glyph { transform-origin:9px 9px; animation:move 16.8s ease-in-out -0.6s infinite }
+  </style>
+  <rect x=".5" y=".5" width="75" height="27" rx="6" fill="#0c211f" stroke="#245247"/>
+  <g transform="translate(7,5)" fill="#7ce8ae" color="#7ce8ae">
+    <g class="glyph"><path d="M1 3h16v2H1zM3 6h2v8H3zm3.5 0h2v11h-2zM10 6h2v7h-2zm3.5 0h2v4h-2z"/></g>
+  </g>
+  <text x="31" y="18.5" font-family="Arial, sans-serif" font-size="13" textLength="36" lengthAdjust="spacingAndGlyphs" fill="#d2f3dd">pytest</text>
+</svg>

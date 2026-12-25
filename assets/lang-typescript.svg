@@ -2,11 +2,11 @@
   <title>TypeScript</title>
   <style>
     @keyframes move {
-      0%,16%,100% { transform:none }
-      5% { transform:scale(.8) }
-      9% { transform:scale(1.12) }
+      0%,6.4%,100% { transform:none }
+      2% { transform:scale(.8) }
+      3.6% { transform:scale(1.12) }
     }
-    .glyph { transform-origin:9px 9px; animation:move 8s ease-in-out -7s infinite }
+    .glyph { transform-origin:9px 9px; animation:move 16.8s ease-in-out -12.6s infinite }
   </style>
   <rect x=".5" y=".5" width="101" height="27" rx="6" fill="#0c211f" stroke="#245247"/>
   <g transform="translate(7,5)" fill="#7ce8ae"><g class="glyph"><rect width="17" height="17" rx="2"/><text x="2" y="14" fill="#0c211f" font-size="10" font-weight="bold" font-family="Arial">TS</text></g></g>

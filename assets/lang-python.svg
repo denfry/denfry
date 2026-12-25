@@ -2,11 +2,11 @@
   <title>Python</title>
   <style>
     @keyframes move {
-      0%,16%,100% { transform:none }
-      6% { transform:rotate(-18deg) }
-      11% { transform:rotate(10deg) }
+      0%,6.4%,100% { transform:none }
+      2.4% { transform:rotate(-18deg) }
+      4.4% { transform:rotate(10deg) }
     }
-    .glyph { transform-origin:9px 9px; animation:move 8s ease-in-out infinite }
+    .glyph { transform-origin:9px 9px; animation:move 16.8s ease-in-out -13.2s infinite }
   </style>
   <rect x=".5" y=".5" width="80" height="27" rx="6" fill="#0c211f" stroke="#245247"/>
   <g transform="translate(7,5)" fill="#7ce8ae"><g class="glyph"><path d="M5 2q4-2 8 0v5q0 2-2 2H6q-2 0-2 2v3H2Q0 10 2 6h7V5H5z"/><path fill="#bcf59e" d="M13 16q-4 2-8 0v-5q0-1 2-1h5q2 0 2-2V4h2q2 4 0 8H9v1h4z"/><path fill="#0c211f" d="M6 3h2v1H6zm4 11h2v1h-2z"/></g></g>

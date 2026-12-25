@@ -48,12 +48,49 @@ I added [SFTP browsing](https://github.com/gelenmedya/rustyfiles/pull/1490) and 
 ### Stack
 
 <p>
+  <strong>Backend</strong><br/>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/lang-nodejs.svg" /><img src="assets/lang-nodejs.svg" alt="Node.js" /></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/lang-fastify.svg" /><img src="assets/lang-fastify.svg" alt="Fastify" /></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/lang-nestjs.svg" /><img src="assets/lang-nestjs.svg" alt="NestJS" /></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/lang-fastapi.svg" /><img src="assets/lang-fastapi.svg" alt="FastAPI" /></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/lang-springboot.svg" /><img src="assets/lang-springboot.svg" alt="Spring Boot" /></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/lang-mcp.svg" /><img src="assets/lang-mcp.svg" alt="MCP" /></picture>
+</p>
+
+<p>
+  <strong>Languages</strong><br/>
   <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/lang-python.svg" /><img src="assets/lang-python.svg" alt="Python" /></picture>
   <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/lang-typescript.svg" /><img src="assets/lang-typescript.svg" alt="TypeScript" /></picture>
   <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/lang-go.svg" /><img src="assets/lang-go.svg" alt="Go" /></picture>
   <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/lang-java.svg" /><img src="assets/lang-java.svg" alt="Java" /></picture>
   <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/lang-rust.svg" /><img src="assets/lang-rust.svg" alt="Rust" /></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/lang-powershell.svg" /><img src="assets/lang-powershell.svg" alt="PowerShell" /></picture>
+</p>
+
+<p>
+  <strong>Data &amp; messaging</strong><br/>
   <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/lang-postgresql.svg" /><img src="assets/lang-postgresql.svg" alt="PostgreSQL" /></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/lang-redis.svg" /><img src="assets/lang-redis.svg" alt="Redis" /></picture>
   <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/lang-kafka.svg" /><img src="assets/lang-kafka.svg" alt="Kafka" /></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/lang-clickhouse.svg" /><img src="assets/lang-clickhouse.svg" alt="ClickHouse" /></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/lang-sqlite.svg" /><img src="assets/lang-sqlite.svg" alt="SQLite" /></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/lang-elasticsearch.svg" /><img src="assets/lang-elasticsearch.svg" alt="Elasticsearch" /></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/lang-qdrant.svg" /><img src="assets/lang-qdrant.svg" alt="Qdrant" /></picture>
+</p>
+
+<p>
+  <strong>Apps</strong><br/>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/lang-react.svg" /><img src="assets/lang-react.svg" alt="React" /></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/lang-nextjs.svg" /><img src="assets/lang-nextjs.svg" alt="Next.js" /></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/lang-electron.svg" /><img src="assets/lang-electron.svg" alt="Electron" /></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/lang-capacitor.svg" /><img src="assets/lang-capacitor.svg" alt="Capacitor" /></picture>
+</p>
+
+<p>
+  <strong>Infrastructure &amp; testing</strong><br/>
   <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/lang-docker.svg" /><img src="assets/lang-docker.svg" alt="Docker" /></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/lang-linux.svg" /><img src="assets/lang-linux.svg" alt="Linux" /></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/lang-githubactions.svg" /><img src="assets/lang-githubactions.svg" alt="GitHub Actions" /></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/lang-playwright.svg" /><img src="assets/lang-playwright.svg" alt="Playwright" /></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/lang-pytest.svg" /><img src="assets/lang-pytest.svg" alt="pytest" /></picture>
 </p>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="105" height="28" viewBox="0 0 105 28">
+  <title>ClickHouse</title>
+  <style>
+    @keyframes move {
+      0%,6%,100% { transform:none }
+      3% { transform:scaleY(.68) }
+    }
+    .glyph { transform-origin:9px 9px; animation:move 16.8s ease-in-out -7.8s infinite }
+  </style>
+  <rect x=".5" y=".5" width="104" height="27" rx="6" fill="#0c211f" stroke="#245247"/>
+  <g transform="translate(7,5)" fill="#7ce8ae" color="#7ce8ae">
+    <g class="glyph"><path d="M1 1h2v16H1zM5 1h2v16H5zM9 1h2v16H9zM13 1h2v16h-2zm3 6h2v5h-2z"/></g>
+  </g>
+  <text x="31" y="18.5" font-family="Arial, sans-serif" font-size="13" textLength="65" lengthAdjust="spacingAndGlyphs" fill="#d2f3dd">ClickHouse</text>
+</svg>

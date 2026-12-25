@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="82" height="28" viewBox="0 0 82 28">
+  <title>NestJS</title>
+  <style>
+    @keyframes move {
+      0%,6%,100% { transform:none }
+      3% { transform:rotate(-14deg) }
+    }
+    .glyph { transform-origin:9px 9px; animation:move 16.8s ease-in-out -15.6s infinite }
+  </style>
+  <rect x=".5" y=".5" width="81" height="27" rx="6" fill="#0c211f" stroke="#245247"/>
+  <g transform="translate(7,5)" fill="#7ce8ae" color="#7ce8ae">
+    <g class="glyph"><path d="M11 0q5 0 5 4 4 6-1 11-3 3-8 2 7-2 6-7-2 7-10 5 6-1 5-6L5 8l-2 3-3-4 4-3h2L4 1q5 0 7 3 3-1 0-4Z"/><circle cx="5.5" cy="6" r="0.8" fill="#0c211f"/></g>
+  </g>
+  <text x="31" y="18.5" font-family="Arial, sans-serif" font-size="13" textLength="42" lengthAdjust="spacingAndGlyphs" fill="#d2f3dd">NestJS</text>
+</svg>

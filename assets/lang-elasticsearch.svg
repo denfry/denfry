@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="118" height="28" viewBox="0 0 118 28">
+  <title>Elasticsearch</title>
+  <style>
+    @keyframes move {
+      0%,6%,100% { transform:none }
+      3% { transform:translateX(2px) scale(.9) }
+    }
+    .glyph { transform-origin:9px 9px; animation:move 16.8s ease-in-out -6.6s infinite }
+  </style>
+  <rect x=".5" y=".5" width="117" height="27" rx="6" fill="#0c211f" stroke="#245247"/>
+  <g transform="translate(7,5)" fill="#7ce8ae" color="#7ce8ae">
+    <g class="glyph"><path d="M1 6A8.5 8.5 0 0 1 16 4L13 6ZM.6 7.4H11a1.6 1.6 0 0 1 0 3.2H.6zM1 12h12l3 2A8.5 8.5 0 0 1 1 12Z"/></g>
+  </g>
+  <text x="31" y="18.5" font-family="Arial, sans-serif" font-size="13" textLength="78" lengthAdjust="spacingAndGlyphs" fill="#d2f3dd">Elasticsearch</text>
+</svg>

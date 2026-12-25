@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="79" height="28" viewBox="0 0 79 28">
+  <title>Fastify</title>
+  <style>
+    @keyframes move {
+      0%,6%,100% { transform:none }
+      3% { transform:translate(3px,-1px) }
+    }
+    .glyph { transform-origin:9px 9px; animation:move 16.8s ease-in-out -16.2s infinite }
+  </style>
+  <rect x=".5" y=".5" width="78" height="27" rx="6" fill="#0c211f" stroke="#245247"/>
+  <g transform="translate(7,5)" fill="#7ce8ae" color="#7ce8ae">
+    <g class="glyph"><path d="M0 7h5l2-2 10-3-3 5 4-1-7 8 1-4-9 6 4-6-6-1 7-1z"/><circle cx="12" cy="5.6" r="0.95" fill="#0c211f"/></g>
+  </g>
+  <text x="31" y="18.5" font-family="Arial, sans-serif" font-size="13" textLength="39" lengthAdjust="spacingAndGlyphs" fill="#d2f3dd">Fastify</text>
+</svg>

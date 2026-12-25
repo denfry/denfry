@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="101" height="28" viewBox="0 0 101 28">
+  <title>Playwright</title>
+  <style>
+    @keyframes move {
+      0%,6%,100% { transform:none }
+      3% { transform:rotate(-14deg) }
+    }
+    .glyph { transform-origin:9px 9px; animation:move 16.8s ease-in-out -1.2s infinite }
+  </style>
+  <rect x=".5" y=".5" width="100" height="27" rx="6" fill="#0c211f" stroke="#245247"/>
+  <g transform="translate(7,5)" fill="#7ce8ae" color="#7ce8ae">
+    <g class="glyph"><path fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" d="M6 13Q1 13 1 4l4 1M3 7h1M4 10l1-1"/><path d="M6 3q5 2 11-2 2 10-3 14-7 1-8-12Z"/><path stroke="#0c211f" fill="none" stroke-width="1.5" d="M8 7h3m2-1h3m-6 4q3 3 5-1"/></g>
+  </g>
+  <text x="31" y="18.5" font-family="Arial, sans-serif" font-size="13" textLength="61" lengthAdjust="spacingAndGlyphs" fill="#d2f3dd">Playwright</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="86" height="28" viewBox="0 0 86 28">
+  <title>Node.js</title>
+  <style>
+    @keyframes move {
+      0%,6%,100% { transform:none }
+      3% { transform:scale(1.14) rotate(6deg) }
+    }
+    .glyph { transform-origin:9px 9px; animation:move 16.8s ease-in-out -16.8s infinite }
+  </style>
+  <rect x=".5" y=".5" width="85" height="27" rx="6" fill="#0c211f" stroke="#245247"/>
+  <g transform="translate(7,5)" fill="#7ce8ae" color="#7ce8ae">
+    <g class="glyph"><path fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" d="M9 1 16 5v8l-7 4-7-4V5zM6 12V7l3-1.6L12 7v5"/></g>
+  </g>
+  <text x="31" y="18.5" font-family="Arial, sans-serif" font-size="13" textLength="46" lengthAdjust="spacingAndGlyphs" fill="#d2f3dd">Node.js</text>
+</svg>

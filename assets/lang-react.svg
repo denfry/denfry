@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="74" height="28" viewBox="0 0 74 28">
+  <title>React</title>
+  <style>
+    @keyframes move {
+      0%,6%,100% { transform:none }
+      3% { transform:rotate(60deg) }
+    }
+    .glyph { transform-origin:9px 9px; animation:move 16.8s ease-in-out -5.4s infinite }
+  </style>
+  <rect x=".5" y=".5" width="73" height="27" rx="6" fill="#0c211f" stroke="#245247"/>
+  <g transform="translate(7,5)" fill="#7ce8ae" color="#7ce8ae">
+    <g class="glyph"><circle cx="9" cy="9" r="1.8" fill="currentColor"/><ellipse cx="9" cy="9" rx="8.4" ry="3.4" transform="rotate(0 9 9)" stroke="currentColor" fill="none" stroke-width="1.2"/><ellipse cx="9" cy="9" rx="8.4" ry="3.4" transform="rotate(60 9 9)" stroke="currentColor" fill="none" stroke-width="1.2"/><ellipse cx="9" cy="9" rx="8.4" ry="3.4" transform="rotate(120 9 9)" stroke="currentColor" fill="none" stroke-width="1.2"/></g>
+  </g>
+  <text x="31" y="18.5" font-family="Arial, sans-serif" font-size="13" textLength="34" lengthAdjust="spacingAndGlyphs" fill="#d2f3dd">React</text>
+</svg>

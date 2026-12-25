@@ -2,9 +2,9 @@
   <img src="assets/backend.png" width="100%" alt="denfry — server racks, a network switch and a cat on the night shift" />
 </p>
 
-**Danila Yurkov** · Backend engineer
+## Danila Yurkov
 
-I build dispatch software for heating and water networks. The Node.js server runs entirely on built-in modules.
+I'm a backend engineer in Moscow. Since **2024**, I've built and maintained the internal software for a municipal utility as its sole developer.
 
 <p>
   <a href="https://denfry.github.io/"><img src="assets/portfolio.svg" alt="Portfolio" /></a>
@@ -12,12 +12,45 @@ I build dispatch software for heating and water networks. The Node.js server run
   <a href="https://t.me/denfry"><img src="assets/work.svg" alt="Open to work" /></a>
 </p>
 
-### Projects & contributions
+### At work
 
-<a href="https://github.com/denfry/codebase-index"><img align="middle" src="assets/code.svg" alt="codebase-index" /></a> &nbsp; **54.7%** top-3 hit rate vs. **30.4%** for ripgrep across [450 queries](https://github.com/denfry/codebase-index/blob/main/docs/BENCHMARKS.md).
+<img src="assets/pulse.svg" align="middle" alt="" /> &nbsp;**Dispatch dashboard** · [31 releases](https://github.com/denfry/mzkp-asutp-releases/releases)
 
-<a href="https://github.com/denfry/mcpfabric"><img align="middle" src="assets/mc.svg" alt="MCPFabric" /></a> &nbsp; **70+** Minecraft tools for MCP. [**9,500+** Modrinth downloads](https://modrinth.com/mod/mcpfabric).
+Dispatchers track heating and water systems on one map, with live readings from **2 IoT providers** and alerts in Telegram. The read-only backend runs on Node.js without third-party packages.
 
-<a href="https://github.com/denfry/WindowsCleaner"><img align="middle" src="assets/windows.svg" alt="WindowsCleaner" /></a> &nbsp; **119**&nbsp;cleanup&nbsp;tasks, **77** reversible tweaks and **43** checks.
+<img src="assets/docs.svg" align="middle" alt="" /> &nbsp;**Task manager** · Windows & Android
 
-<a href="https://github.com/gelenmedya/rustyfiles"><img align="middle" src="assets/rust.svg" alt="rustyfiles" /></a> &nbsp; [**73**&nbsp;merged&nbsp;PRs](https://github.com/gelenmedya/rustyfiles/pulls?q=is%3Apr+is%3Amerged+author%3Adenfry), including [SFTP browsing](https://github.com/gelenmedya/rustyfiles/pull/1490) and [duplicate detection](https://github.com/gelenmedya/rustyfiles/pull/1751).
+Staff assign tasks and edit attached documents in Collabora. Each backend test gets a fresh PostgreSQL database.
+
+### Projects
+
+<a href="https://github.com/denfry/streamforge-go"><img align="middle" src="assets/stream.svg" alt="StreamForge" /></a> &nbsp; Go worker pool. [**792 ns** per submission, **0 allocations**](https://github.com/denfry/streamforge-go#benchmark-observed-locally) in a local test with a no-op handler.
+
+<a href="https://github.com/denfry/signalbridge-nest-java"><img align="middle" src="assets/signals.svg" alt="SignalBridge" /></a> &nbsp; UDP and TCP events go through Kafka. Spring saves the event and sequence state in **1 transaction**.
+
+<a href="https://github.com/denfry/codebase-index"><img align="middle" src="assets/code.svg" alt="codebase-index" /></a> &nbsp; Found a relevant file in the top 3 for **54.7%** of [450 queries](https://github.com/denfry/codebase-index/blob/main/docs/BENCHMARKS.md), versus **30.4%** for ripgrep.
+
+<a href="https://github.com/denfry/mcpfabric"><img align="middle" src="assets/mc.svg" alt="MCPFabric" /></a> &nbsp; **70+** tools to explore, build and craft in Minecraft over MCP. [**9,500+** Modrinth downloads](https://modrinth.com/mod/mcpfabric).
+
+<a href="https://github.com/denfry/WindowsCleaner"><img align="middle" src="assets/windows.svg" alt="WindowsCleaner" /></a> &nbsp; **119**&nbsp;cleanup&nbsp;tasks, **77** reversible tweaks and **43** diagnostic checks for Windows 10 and 11.
+
+<a href="https://github.com/denfry/claude-skills"><img align="middle" src="assets/skills.svg" alt="claude-skills" /></a> &nbsp; **18–52%** shorter responses across **4** A/B tests. Both versions passed every content check.
+
+### Open source contributions
+
+<a href="https://github.com/gelenmedya/rustyfiles"><img align="middle" src="assets/rust.svg" alt="rustyfiles" /></a> &nbsp; [**73**&nbsp;merged&nbsp;PRs](https://github.com/gelenmedya/rustyfiles/pulls?q=is%3Apr+is%3Amerged+author%3Adenfry) in a Rust file manager.
+
+I added [SFTP browsing](https://github.com/gelenmedya/rustyfiles/pull/1490) and [two-way file transfers](https://github.com/gelenmedya/rustyfiles/pull/1716), then brought [duplicate detection to Linux](https://github.com/gelenmedya/rustyfiles/pull/4117).
+
+### Stack
+
+<p>
+  <img src="assets/lang-python.svg" alt="Python" />
+  <img src="assets/lang-typescript.svg" alt="TypeScript" />
+  <img src="assets/lang-go.svg" alt="Go" />
+  <img src="assets/lang-java.svg" alt="Java" />
+  <img src="assets/lang-rust.svg" alt="Rust" />
+  <img src="assets/lang-postgresql.svg" alt="PostgreSQL" />
+  <img src="assets/lang-kafka.svg" alt="Kafka" />
+  <img src="assets/lang-docker.svg" alt="Docker" />
+</p>
